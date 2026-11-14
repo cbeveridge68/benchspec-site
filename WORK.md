@@ -1,5 +1,27 @@
 # Work record — Lot 31 catalogue batch 1
 
+## Production publication authorised — 14 November 2026
+
+Craig requested deployment of the reviewed 1783-BMS10CL addition, 13 price corrections and PDN quantity correction. Existing production hosting is Cloudflare Workers Builds for `benchspec-site`, connected to GitHub `main`; the preceding production commit `ba9803cb3980029e005809ea39bfde3df37429c8` has a successful Workers Builds check. Use that existing deployment path, preserving the `site/` web root and current domain configuration. This entry is included in the deployment commit. Its GitHub check and the user-facing handoff record the final build/public-host verification outcome. The earlier local-only statements below describe the completed content-review stage.
+
+Publication preflight: 34 HTML pages pass `tools/check_site.py --publication`; diff whitespace check passes. Visual-browser verification remains unavailable as recorded below. No eBay, ERP, Ops, hosting-access or DNS changes are included.
+
+
+## Stratix 10-port addition and eBay reconciliation — 14 November 2026
+
+- Added `/products/allen-bradley-1783-bms10cl/`, its available-equipment card and sitemap entry. The catalogue now contains 31 available records and two retained sold records (34 canonical URLs including the homepage).
+- Identity, positioning, configuration, condition and selective manufacturer data come from `../bs-ops/lots/grays-3037070-lot-5025/items/5025-3037070-stratix-5700-batch/audit.md` and `listing-bms10cl.md`, including the owner's 14 November working updates. Ops base revision is `5d0401acbbd997c17675a7c866cbb5cdc34fe73d`; audit SHA-256 at review was `3237c7b825b5efa2cebfed5071e8322bfc0962d2388cfdfcbe6cc0e30a20f8dc`. No Ops working changes were altered or committed.
+- Built a temporary evidence map before drafting. Exact model/MPN is `1783-BMS10CL`, Series A, manufacturer part `PN-141658`; ten logical network ports comprise eight 10/100 Mbps RJ45 ports and two 10/100 Mbps RJ45/SFP combination ports. Input is 12–48 V DC Class 2/SELV, mounting DIN rail, manufacturer dimensions 91.4 × 129.5 × 116.7 mm and approximate weight 1.25 kg. No installed firmware, functional results or factory reset is claimed. The proposed ERP SKU is not presented as confirmed; public reference is the batch audit plus the 10-port identity.
+- Source photos `5025-3037070_005_bms10cl-front.png` and `5025-3037070_006_bms10cl-side-label.png` were visually inspected, copied byte-for-byte to `raw-images/allen-bradley-1783-bms10cl/`, and converted to full-resolution and 480 px WebP. Image order is actual front, then label. No generated imagery or image retouching.
+- Craig's supplied Seller Hub export establishes the new offer as eBay `198793096439`, A$249, quantity one. It supersedes the Ops price proposal for this public offer. Direct public eBay retrieval returned an error page; commercial facts are attributed to the supplied export.
+- Matched all 39 export offers by exact eBay ID. Updated 13 existing prices and the 1734-PDN quantity (four → one) consistently across cards, offers, metadata and JSON-LD. All 31 available pages now match the export's prices and displayed quantities. The other eight export offers are IT stock outside the existing catalogue scope. No eBay prices, ERP balances or transaction terms were changed.
+- Identified a separate missing automation page from Ops: 1794-AENT/B factory-labelled FW 4.3 group, item `198768090709`, owner-reported six listed units on 3 November. It is absent from this export, so current commercial facts remain unconfirmed. All LabTech offers present in the export have pages. Do not conflate this missing group with the retained sold factory-FW-4.004 page.
+- Factual/editorial review confirms that the new page, card, SEO and structured data share the same identity, physical-condition scope, inclusions and current offer. New technical/numeric claims trace to the evidence map. Automated comparison confirms that the 13 price-only pages preserve their prior technical copy exactly. The PDN title was shortened to meet the validator's title-length rule and revision-group tracking was removed from its current-stock description.
+- Source gaps and the pre-existing Parker PPS1 technical-copy/Ops conflict are explicitly recorded in [the reconciliation report](CATALOGUE_RECONCILIATION_2026-11-14.md). No new technical claims were introduced on legacy price-only pages.
+- `tools/check_site.py` in normal/publication modes, the 31-offer price/quantity/card comparison, sitemap XML parsing, original-image equality and `git diff --check` pass. HTML Validate 11 passes catalogue-wide with its `long-title` rule disabled; the default rule additionally flags five pre-existing titles on unchanged pages. The new and updated PDN titles meet the 70-character limit.
+- Desktop/mobile browser rendering could not be completed: the computer-use service reports no browsers. Existing responsive layout is reused, source photographs were visually inspected and static checks pass, but no rendered-layout sign-off is claimed. Work remains local; no commit, push, deployment or hosting/DNS changes.
+
+
 ## Allen-Bradley POINT I/O catalogue additions — 2 November 2026
 
 - Refreshed the durable Ops source to commit `9f6a652` and grounded the six added offers in their matching audit, approved listing and pricing records. The batch is limited to automation equipment; the recently listed AAEON and Dell IT equipment remains outside the catalogue.

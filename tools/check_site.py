@@ -165,6 +165,7 @@ def check(root, publication=False):
                 "used condition with normal cosmetic wear from prior service. powered on with the module status indicator green",
                 "green module status",
                 "green system power and devicenet power indicators",
+                "model and series a checked against the side label. inspection covers identity and visible physical condition",
                 "this was a functional response test. the matching tsi factory calibration certificate is dated 8 april 2014",
             )
             if rel == "products/infinity-fluids-ptc-12-20-1p/index.html":
