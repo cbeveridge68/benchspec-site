@@ -1,5 +1,25 @@
 # Work record — Lot 31 catalogue batch 1
 
+## eBay price reconciliation and publication — 25 November 2026
+
+- Craig requested price reconciliation, push and deployment. Matched the supplied 39-offer eBay Seller Hub snapshot by exact item ID against all 31 active catalogue offers. Seven prices changed; 24 already matched. The eight offers without catalogue pages remain outside this price-only task.
+- Updated catalogue cards, visible offers, price-bearing descriptions/metadata and Product/Offer JSON-LD together:
+
+| Product | Previous AUD | Current AUD | eBay item |
+|---|---:|---:|---|
+| Allen-Bradley 1734-232ASC FW 4.002 | 54.90 | 45.90 | 198753927515 |
+| Allen-Bradley 1734-ADN FW 3.001 | 69.95 | 59.95 | 198748555011 |
+| Allen-Bradley 1734-AENT | 149.00 | 135.00 | 198750828723 |
+| Allen-Bradley 1783-BMS20CL | 359.00 | 329.00 | 198714140303 |
+| Allen-Bradley 1791DS-IB8XOB8 | 99.00 | 59.00 | 198740433703 |
+| Swagelok 6LV-CW4BW4 | 190.00 | 149.00 | 198641044435 |
+| Swagelok SS-DLTW4 | 290.00 | 249.00 | 198644297312 |
+
+- Reviewed the corresponding Allen-Bradley Ops audit/listing/pricing evidence in `../bs-ops` (`cbeveridge68/benchspec-ops`, base revision `5d0401acbbd997c17675a7c866cbb5cdc34fe73d`). The two Swagelok per-item audit gaps remain as documented in the 14 November reconciliation; Ops `lots/README.md` identifies both exact offers and the earlier site work records their consolidated Lot 31 audit provenance. This update changes only public asking prices and review dates, adding no technical or condition claims. Current owner-supplied selling-channel prices supersede older Ops asking-price snapshots.
+- Updated the seven catalogue review dates and regenerated the sitemap. Automated comparison confirms all 31 active prices agree across the supplied snapshot, homepage cards, visible offers and JSON-LD. Changed detail pages differ only in prices and review dates; both sold records remain byte-identical. Normal and publication checks pass across 34 HTML pages; sitemap XML and diff whitespace checks pass.
+- Public eBay retrieval failed, so these are owner-supplied Seller Hub prices, not an independently retrieved live snapshot. Desktop/mobile browser review is unavailable: computer-use inventory returned no browsers. Existing layout, assets, identity, technical copy, quantities, availability, eBay destinations and transaction terms are preserved.
+- Publication uses the existing GitHub `main` → Cloudflare Workers Builds pipeline for `benchspec-site`, preserving the `site/` web root and domain configuration. Final commit, build result and public-price verification are reported in the task handoff.
+
 ## Production publication authorised — 14 November 2026
 
 Craig requested deployment of the reviewed 1783-BMS10CL addition, 13 price corrections and PDN quantity correction. Existing production hosting is Cloudflare Workers Builds for `benchspec-site`, connected to GitHub `main`; the preceding production commit `ba9803cb3980029e005809ea39bfde3df37429c8` has a successful Workers Builds check. Use that existing deployment path, preserving the `site/` web root and current domain configuration. This entry is included in the deployment commit. Its GitHub check and the user-facing handoff record the final build/public-host verification outcome. The earlier local-only statements below describe the completed content-review stage.

@@ -2,7 +2,7 @@
 
 Small, hand-authored catalogue for specialist technical equipment and parts. Production origin: **https://benchspec.com.au**. Purchases take place on eBay.
 
-The catalogue contains thirty-one available-equipment pages, plus retained sold records for the Allen-Bradley 1794-AENT/B adapter group and TSI 4140D thermal mass flow meter kit. The original Lot 31 process, flow, pressure, filtration and high-purity equipment remains available. Actual-item photographs are included throughout. Evidence, item-specific blockers and separate launch checks are recorded in [WORK.md](WORK.md). The latest price and page-coverage comparison is in [the 14 November reconciliation](CATALOGUE_RECONCILIATION_2026-11-14.md).
+The catalogue contains thirty-one available-equipment pages, plus retained sold records for the Allen-Bradley 1794-AENT/B adapter group and TSI 4140D thermal mass flow meter kit. The original Lot 31 process, flow, pressure, filtration and high-purity equipment remains available. Actual-item photographs are included throughout. Evidence, item-specific blockers and separate launch checks are recorded in [WORK.md](WORK.md), including the latest price reconciliation dated 25 November 2026. Page coverage and source gaps are recorded in [the 14 November reconciliation](CATALOGUE_RECONCILIATION_2026-11-14.md).
 
 ## Preview and check
 
