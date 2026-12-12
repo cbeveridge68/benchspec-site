@@ -1,5 +1,18 @@
 # Work record — Lot 31 catalogue batch 1
 
+## eBay price reconciliation — 12 December 2026
+
+- Reconciled all 30 available catalogue offers with Craig's current 38-offer Seller Hub Active listings export: 29 exact item IDs plus the sole matching 1734-AENT Series A offer under its current ID `198825402358` (formerly `198750828723`). AENT price remains A$135 and quantity one; both the purchase link and structured Offer now use the supplied current destination. No new physical-unit or testing claim inferred.
+- Seven asking prices changed: 1783-BMS20CL A$329 → A$279; 1791DS-IB8XOB8 A$59 → A$45.90; Domel 497.3.230 A$319 → A$259; MAG-VIEW MVM-050-Q A$300 → A$259; Perma Pure FC125-240-5MP A$499 → A$299; SensorTechnics CTU7001GY7C2 A$99 → A$89; Swagelok KPR1DRF412A20000 A$349 → A$299.
+- Corrected stale currency mentions in four additional pages whose visible asking prices already matched: OMEGA PX2300-0.5BDI, Parker PPS1-1C1-RWL, Spirax Sarco FA-150 and Swagelok PGI-63S-PG300-LA01. Reconciled all price-bearing metadata/descriptions on the seven changed-price pages as well.
+- Reviewed durable Ops audit/listing sources and exact-model item references at local base `e7a7319764845715008b61abe985af717451524c`; the legacy per-item audit gaps and Parker technical-copy conflict remain documented. These edits add only owner-supplied commercial facts; technical/condition/test claims and actual-item photography are unchanged. No Ops, ERPNext or eBay records were edited.
+- Twelve detail-page review dates updated and sitemap regenerated. Automated comparison confirms all 30 prices across cards, visible offers, every currency mention, metadata and JSON-LD, all available quantities, and current destinations. Normal/publication catalogue checks pass for 34 HTML pages; sitemap XML and diff checks pass. Normalised before/after comparison proves that product changes are limited to prices/review dates/AENT destination, and all three sold pages remain byte-identical.
+- Desktop (1440 px) and mobile (390 px) browser checks pass for all 12 changed detail pages and their catalogue cards: correct prices, current destinations, available status, review dates, decoded images and no horizontal overflow. All 24 rendered price panels were visually reviewed; hierarchy, line wrapping, buttons and prices are clear. Catalogue counts remain 30 available / 3 sold.
+- HTML Validate 11.28.0 passes across all 34 pages with the previously documented long-title rule exception; no HTML/layout changes were required.
+- Publication continues through the existing GitHub main → Cloudflare Workers Builds pipeline. Final build status and live-host price verification are reported in the task handoff.
+- Full comparison: [12 December reconciliation](CATALOGUE_RECONCILIATION_2026-12-12.md). Temporary source/evidence map and review artifacts are ignored under `.qa/price-reconciliation-2026-12-12/`. Eight uncatalogued export offers remain outside this price-only scope.
+
+
 ## eBay price reconciliation and publication — 25 November 2026
 
 - Craig requested price reconciliation, push and deployment. Matched the supplied 39-offer eBay Seller Hub snapshot by exact item ID against all 31 active catalogue offers. Seven prices changed; 24 already matched. The eight offers without catalogue pages remain outside this price-only task.
